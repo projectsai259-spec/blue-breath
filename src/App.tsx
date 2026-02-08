@@ -133,7 +133,7 @@ function OnboardingScreen({
 
       {/* En-tête */}
       <header className="onboarding-header">
-        <span className="app-title" style={{ fontWeight: 700, fontSize: '24px' }}>blue breath</span>
+        <span className="app-title" style={{ fontWeight: 700, fontSize: '24px' }}>breatheblue</span>
       </header>
 
       {/* Contenu central */}
@@ -173,7 +173,7 @@ function OnboardingScreen({
 }
 
 // ─── Composant principal ─────────────────────────────────────────────────────
-export function App() {
+export default function App() {
   // introStep: 0 = Philosophie, 1 = Science, 2 = Application principale
   const [introStep, setIntroStep] = useState(0);
   const [mainVisible, setMainVisible] = useState(false);
@@ -403,7 +403,7 @@ export function App() {
 
       {/* En-tête */}
       <header className="app-header">
-        <span className="app-title">breathblue</span>
+        <span className="app-title">breatheblue</span>
 
         {/* Sélecteur de technique */}
         <nav className="technique-selector">
